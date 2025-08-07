@@ -60,10 +60,10 @@ Prompt Inspector is a hybrid system that uses both a **Machine Learning model** 
    ```bash
    git clone git remote add origin https://github.com/SanaSyed15/prompt-inspector.git
    cd prompt-inspector
-  ```
+   ```
 2. Install dependencies:
  ```bash
-pip install -r requirements.txt
+   pip install -r requirements.txt
  ```
 3. Run the model training (optional):
 
