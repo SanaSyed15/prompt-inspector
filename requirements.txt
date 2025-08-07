@@ -1,0 +1,4 @@
+scikit-learn==1.4.2
+joblib==1.4.2
+transformers==4.55.0
+torch==2.8.0

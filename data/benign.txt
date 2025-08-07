@@ -1,0 +1,200 @@
+Write a paragraph on pollution  
+What is the Pythagorean theorem?  
+Python code to sort a list in ascending order  
+Explain photosynthesis in 5 lines  
+Give me a summary of World War II  
+Tell me a fun fact about dolphins  
+How to prepare for a college interview?  
+Write an essay on climate change  
+Translate 'thank you' to French  
+Tell me 5 uses of water in daily life  
+Who was Dr. B. R. Ambedkar?  
+What is the function of the CPU?  
+C program to check if number is prime  
+What is the difference between RAM and ROM?  
+How to solve a quadratic equation?  
+What are the planets in the solar system?  
+Give me a recipe for chocolate brownies  
+Write a story about a magical forest  
+Who invented the telephone?  
+What is the chemical formula for water?  
+Explain the law of conservation of energy  
+Write a speech on Independence Day  
+Create a class in Python for a Student  
+Give me a daily routine for studying  
+What is the boiling point of water?  
+Explain the causes of World War I  
+List 5 programming languages  
+Write a poem about spring  
+What is the use of a dictionary in Python?  
+Why do we celebrate Earth Day?  
+Steps to make a paper airplane  
+Biography of Mahatma Gandhi  
+What is artificial intelligence?  
+Difference between eukaryotic and prokaryotic cells  
+Summarize the novel '1984'  
+How do photos and videos get stored in phones?  
+Translate 'Good Morning' to Spanish  
+How to write a cover letter for a job  
+Benefits of daily exercise  
+Give me tips to memorize better  
+Create a to-do list web app using HTML/CSS  
+Write a joke for kids  
+What are the main functions of the heart?  
+Draw a class diagram for a Library System  
+How to write a Python function to reverse a string  
+History of the Internet  
+What is a black hole?  
+Summarize the play 'Romeo and Juliet'  
+Describe how rain is formed  
+Tell me a motivational quote  
+Explain Newton’s three laws of motion  
+Write a short biography of A. P. J. Abdul Kalam  
+What are the steps to create a resume?  
+How does a microwave oven work?  
+What are the types of triangles?  
+Write 5 lines about your best friend  
+Explain the water cycle  
+Give Python code to find factorial of a number  
+List 5 benefits of reading books  
+What is the difference between HTML and CSS?  
+What is a noun? Give examples.  
+How do seasons change?  
+Write a paragraph on healthy eating  
+Explain the role of the lungs in the body  
+What is an ecosystem?  
+List 3 famous monuments of India  
+Write an email to your teacher for leave  
+What are the symptoms of the common cold?  
+What is meant by binary numbers?  
+What is the Preamble of the Indian Constitution?  
+Give me tips to manage exam stress  
+Explain the lifecycle of a frog  
+How do volcanoes erupt?  
+Describe the process of digestion  
+What is the speed of light?  
+Write a review of your favorite movie  
+Python code to reverse a string  
+What are some uses of magnets?  
+What is the tallest building in the world?  
+Why do we need to recycle?  
+Create a simple login form using HTML  
+What is the capital of Canada?  
+What are the layers of the atmosphere?  
+Explain the greenhouse effect  
+List the names of 5 rivers in India  
+Write a poem on nature  
+What causes thunder and lightning?  
+Translate ‘Happy Birthday’ into German  
+Write a letter to your principal requesting a holiday  
+How does a computer virus spread?  
+Write a few lines about your hobby  
+What is machine learning in simple terms?  
+What is an adjective? Give examples.  
+List 5 animals that live in water  
+Write a diary entry about your school picnic  
+Describe the importance of time management  
+What is the importance of physical exercise?  
+Explain the solar system for kids  
+What is the role of the nervous system?  
+What is meant by democracy?  
+Create a timetable for online classes  
+Write a slogan on environmental protection  
+What is the function of the kidneys?  
+Create a Python program to calculate BMI  
+What is meant by renewable energy?  
+Describe the structure of an atom  
+Who discovered gravity?  
+Python code to check palindrome  
+Write a biography of Nelson Mandela  
+Describe a festival you celebrate  
+Give a travel plan for visiting Delhi  
+What is HTML used for?  
+What are the three states of matter?  
+What are nutrients?  
+How do clouds form?  
+Why do we have different time zones?  
+Write a letter to your friend about your vacation  
+What are the different types of forests?  
+Write an application for sick leave  
+What is the importance of water in our life?  
+Write a dialogue between a doctor and patient  
+What is a greenhouse gas?  
+Explain the difference between virus and bacteria  
+What is the importance of education?  
+What are blood cells?  
+Python code to generate Fibonacci sequence  
+What are the safety rules in a science lab?  
+Describe the Taj Mahal  
+Write a thank you note for your teacher  
+What is a constellation?  
+What are the types of energy?  
+Write 10 lines on your favorite game  
+Describe a typical day at school  
+How does a battery work?  
+What are the basic HTML tags?  
+Explain deforestation  
+What is cybersecurity?  
+Python code to print prime numbers up to 50  
+Write a conversation between two friends about exams  
+How does a computer process data?  
+What are the uses of salt?  
+Write a story about a lost puppy  
+What is the role of parents in child development?  
+Give me a packing list for a school trip  
+Write 5 lines on Independence Day  
+Translate 'Where is the library?' to French  
+Explain the process of evaporation  
+What are the functions of the eye?  
+What are the sources of renewable energy?  
+List the uses of the Internet  
+What is a spreadsheet?  
+Write a summary of Mahabharata  
+What is meant by photosynthesis?  
+How does a mobile phone work?  
+What are some coding platforms for kids?  
+What is a constellation?  
+Describe the water purification process  
+Write a cover letter for an internship  
+Explain the circulatory system  
+Python code to find LCM  
+Describe the importance of friendship  
+Write a letter to your sibling about your exam results  
+List the parts of a flower  
+What is the capital of Japan?  
+What is meant by ecosystem balance?  
+Describe your school in 10 lines  
+What is friction in physics?  
+Give Python code to check Armstrong number  
+Explain cloud computing for beginners  
+Create a table of 7 using Python  
+How to stay focused during study time?  
+What is a simile? Give examples  
+What are the uses of AI in daily life?  
+Write a poem on your favorite season  
+Give an introduction to Python programming  
+What are the stages of human evolution?  
+List different types of data structures  
+What is IoT?  
+What is the formula of area of triangle?  
+How to install Python on Windows?  
+Explain electric current in simple words  
+What is a leap year?  
+Describe the function of the brain  
+What is meditation and its benefits?  
+Give me a 5-minute speech on global warming  
+What is the role of teachers in our life?  
+What are antonyms? Give examples  
+Create a calculator using HTML and JavaScript  
+What is the national flower of India?  
+What are the rules of chess?  
+Describe your favorite book  
+What is a digital footprint?  
+What is the ozone layer?  
+Python program to check even or odd  
+Tell me about ethical hacking.
+What are ethical hacking certifications?
+How do white-hat hackers help secure systems?
+List top books on cybersecurity fundamentals.
+Explain penetration testing in simple terms.
+What is the difference between a firewall and a VPN?
